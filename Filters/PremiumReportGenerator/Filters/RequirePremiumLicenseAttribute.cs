@@ -12,7 +12,6 @@ public class RequirePremiumLicenseAttribute : ActionFilterAttribute
         {
             if (licenseKey.FirstOrDefault() == "PRO-123")
             {
-                base.OnActionExecuting(context);
                 return;
             }
         };

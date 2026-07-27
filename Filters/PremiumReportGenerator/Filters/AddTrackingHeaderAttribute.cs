@@ -12,6 +12,5 @@ public class AddTrackingHeaderAttribute : ResultFilterAttribute
         {
             context.HttpContext.Response.Headers.Append("X-Tracking-Id", Guid.NewGuid().ToString());
         }
-        base.OnResultExecuting(context);
     }
 }
